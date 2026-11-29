@@ -1,59 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b0d12"/>
-      <stop offset="0.55" stop-color="#151922"/>
-      <stop offset="1" stop-color="#0d1016"/>
+      <stop offset="0" stop-color="#0f1b2d"/>
+      <stop offset="1" stop-color="#1f3a5f"/>
     </linearGradient>
-    <radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#cfd6e2" stop-opacity="0.35"/>
-      <stop offset="1" stop-color="#cfd6e2" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#7f93b3" stop-opacity="0.35"/>
-      <stop offset="1" stop-color="#7f93b3" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.13"/>
-      <stop offset="1" stop-color="#ffffff" stop-opacity="0.04"/>
-    </linearGradient>
-    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/>
-      <stop offset="0.4" stop-color="#ffffff" stop-opacity="0.08"/>
-      <stop offset="1" stop-color="#ffffff" stop-opacity="0.3"/>
-    </linearGradient>
-    <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#ffffff"/>
-      <stop offset="0.45" stop-color="#dfe3ea"/>
-      <stop offset="0.55" stop-color="#9aa3b0"/>
-      <stop offset="1" stop-color="#e9ecf1"/>
-    </linearGradient>
-    <linearGradient id="silverSoft" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#c9cfd8"/>
-      <stop offset="0.5" stop-color="#f2f4f7"/>
-      <stop offset="1" stop-color="#aeb6c2"/>
-    </linearGradient>
-    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.7"/>
-      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
-    </linearGradient>
-    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="30"/></filter>
-    <filter id="shadow" x="-10%" y="-30%" width="120%" height="160%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.45"/></filter>
   </defs>
-
-  <rect width="1200" height="280" rx="18" fill="url(#bg)"/>
-  <g filter="url(#blur)">
-    <circle cx="210" cy="60" r="170" fill="url(#glowA)"/>
-    <circle cx="1020" cy="230" r="200" fill="url(#glowB)"/>
-    <circle cx="760" cy="20" r="120" fill="url(#glowA)"/>
+  <rect width="1200" height="260" rx="14" fill="url(#bg)"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.06">
+    <circle cx="1060" cy="40" r="160"/>
+    <circle cx="1060" cy="40" r="230"/>
+    <circle cx="1060" cy="40" r="300"/>
   </g>
-
-  <rect x="40" y="36" width="1120" height="208" rx="20" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.4"/>
-  <rect x="60" y="37" width="1080" height="1.2" fill="url(#line)"/>
-
-  <text x="600" y="128" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="300" font-size="54" letter-spacing="6" fill="url(#silver)" filter="url(#shadow)">MD YOSUF HASAN LIMON</text>
-  <rect x="510" y="150" width="180" height="1.2" fill="url(#line)"/>
-  <text x="600" y="186" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="400" font-size="21" letter-spacing="3" fill="url(#silverSoft)">SOFTWARE PRODUCT DEVELOPER  ·  WEB  ·  MOBILE  ·  SAAS</text>
-  <text x="600" y="218" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="300" font-size="16" letter-spacing="1.5" fill="#8f98a6">Bochum, Germany  ·  M.Sc. Data Science, TU Dortmund</text>
+  <text x="64" y="112" font-family="Georgia, 'Times New Roman', serif" font-size="50" fill="#ffffff" letter-spacing="1.5">MD Yosuf Hasan Limon</text>
+  <text x="66" y="160" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="23" fill="#c9d6e8">Software Product Developer · Web · Mobile · SaaS</text>
+  <rect x="66" y="190" width="56" height="3" fill="#7fa7d9"/>
+  <text x="138" y="197" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#9fb3cc">Bochum, Germany · M.Sc. Data Science, TU Dortmund</text>
 </svg>
