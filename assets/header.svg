@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f1b2d"/>
+      <stop offset="1" stop-color="#1f3a5f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="260" rx="14" fill="url(#bg)"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.06">
+    <circle cx="1060" cy="40" r="160"/>
+    <circle cx="1060" cy="40" r="230"/>
+    <circle cx="1060" cy="40" r="300"/>
+  </g>
+  <text x="64" y="112" font-family="Georgia, 'Times New Roman', serif" font-size="50" fill="#ffffff" letter-spacing="1.5">MD Yosuf Hasan Limon</text>
+  <text x="66" y="160" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="23" fill="#c9d6e8">Software Product Developer · Web · Mobile · SaaS</text>
+  <rect x="66" y="190" width="56" height="3" fill="#7fa7d9"/>
+  <text x="138" y="197" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#9fb3cc">Bochum, Germany · M.Sc. Data Science, TU Dortmund</text>
+</svg>
